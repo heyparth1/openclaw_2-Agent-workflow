@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+dist/
+build/
+results/raw_timings.jsonl
+results/failure_log.jsonl
+results/summary_stats.json
+results/charts/*.png
+results/charts/*.svg
+.env
+uv.lock

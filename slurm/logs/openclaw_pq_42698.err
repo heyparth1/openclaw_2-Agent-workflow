@@ -1,0 +1,70 @@
+[1;36m(EngineCore_DP0 pid=1590778)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+[1;36m(EngineCore_DP0 pid=1590778)[0;0m Loading safetensors checkpoint shards:  50% Completed | 1/2 [00:01<00:01,  1.86s/it]
+[1;36m(EngineCore_DP0 pid=1590778)[0;0m Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:05<00:00,  2.93s/it]
+[1;36m(EngineCore_DP0 pid=1590778)[0;0m Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:05<00:00,  2.77s/it]
+[1;36m(EngineCore_DP0 pid=1590778)[0;0m 
+[1;36m(APIServer pid=1590030)[0;0m INFO:     Started server process [1590030]
+[1;36m(APIServer pid=1590030)[0;0m INFO:     Waiting for application startup.
+[1;36m(APIServer pid=1590030)[0;0m INFO:     Application startup complete.
+[rank0]:[W328 17:18:53.116365269 ProcessGroupNCCL.cpp:1524] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+nanobind: leaked 2 instances!
+ - leaked instance 0x7fba44d21368 of type "xgrammar.xgrammar_bindings.CompiledGrammar"
+ - leaked instance 0x7fba44d21d28 of type "xgrammar.xgrammar_bindings.GrammarMatcher"
+nanobind: leaked 5 types!
+ - leaked type "xgrammar.xgrammar_bindings.CompiledGrammar"
+ - leaked type "xgrammar.xgrammar_bindings.TokenizerInfo"
+ - leaked type "xgrammar.xgrammar_bindings.Grammar"
+ - leaked type "xgrammar.xgrammar_bindings.GrammarMatcher"
+ - leaked type "xgrammar.xgrammar_bindings.GrammarCompiler"
+nanobind: leaked 47 functions!
+ - leaked function ""
+ - leaked function "concat"
+ - leaked function ""
+ - leaked function "_detect_metadata_from_hf"
+ - leaked function "fill_next_token_bitmask"
+ - leaked function ""
+ - leaked function "_debug_print_internal_state"
+ - leaked function ""
+ - leaked function ""
+ - leaked function "from_ebnf"
+ - leaked function "deserialize_json"
+ - leaked function "from_structural_tag"
+ - leaked function "dump_metadata"
+ - leaked function "clear_cache"
+ - leaked function "accept_string"
+ - leaked function "compile_json_schema"
+ - leaked function "compile_structural_tag"
+ - leaked function "from_vocab_and_metadata"
+ - leaked function "rollback"
+ - leaked function "builtin_json_grammar"
+ - leaked function ""
+ - leaked function "serialize_json"
+ - leaked function "serialize_json"
+ - leaked function "accept_token"
+ - leaked function "serialize_json"
+ - leaked function ""
+ - leaked function "__init__"
+ - leaked function ""
+ - leaked function "deserialize_json"
+ - leaked function ""
+ - leaked function "__init__"
+ - leaked function "get_cache_size_bytes"
+ - leaked function ""
+ - leaked function "find_jump_forward_string"
+ - leaked function "from_json_schema"
+ - leaked function "from_regex"
+ - leaked function "compile_builtin_json_grammar"
+ - leaked function "is_terminated"
+ - leaked function ""
+ - leaked function "deserialize_json"
+ - leaked function ""
+ - leaked function "reset"
+ - leaked function "compile_regex"
+ - leaked function "compile_grammar"
+ - leaked function "to_string"
+ - leaked function "union"
+ - leaked function "__init__"
+nanobind: this is likely caused by a reference counting issue in the binding code.
+[1;36m(APIServer pid=1590030)[0;0m INFO:     Shutting down
+[1;36m(APIServer pid=1590030)[0;0m INFO:     Waiting for application shutdown.
+[1;36m(APIServer pid=1590030)[0;0m INFO:     Application shutdown complete.

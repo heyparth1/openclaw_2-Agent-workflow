@@ -1,0 +1,38 @@
+{
+  "$schema": "https://openclaw.ai/schemas/config.json",
+  "agents": {
+    "borrower-advisor": {
+      "model": {
+        "primary": "vllm/Qwen2.5-7B-Instruct"
+      },
+      "workspace": "./workspaces/borrower"
+    },
+    "compliance-validator": {
+      "model": {
+        "primary": "vllm/Qwen2.5-7B-Instruct"
+      },
+      "workspace": "./workspaces/validator"
+    }
+  },
+  "models": {
+    "providers": {
+      "vllm": {
+        "baseUrl": "http://127.0.0.1:8000",
+        "apiKey": "EMPTY",
+        "api": "openai"
+      }
+    }
+  },
+  "gateway": {
+    "port": 3000
+  },
+  "agentToAgent": {
+    "enabled": true,
+    "allowedRoutes": [
+      {
+        "from": "borrower-advisor",
+        "to": "compliance-validator"
+      }
+    ]
+  }
+}

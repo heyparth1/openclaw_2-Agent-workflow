@@ -1,0 +1,71 @@
+{
+  "run_id": 0,
+  "query": "Can I get a mortgage with a 580 credit score?",
+  "credit_score": 580,
+  "model": "Qwen2.5-7B-Instruct",
+  "tier": "constrained",
+  "prompt_variant": "detailed",
+
+  "agent1_response": "Thank you for your question! With a credit score of 580, you do have options, though they may differ from what's available to borrowers with higher scores.\n\nFor conventional loans, the typical minimum credit score requirement is 620. Since your score is below this threshold, you would not qualify for conventional financing at this time. However, FHA (Federal Housing Administration) loans are specifically designed to help borrowers in your situation. FHA loans accept credit scores as low as 500, though a score of 580 or above qualifies you for the lower down payment option of 3.5%.\n\nWith an FHA loan, you may be able to secure financing with interest rates that, while potentially higher than conventional rates, are still competitive. Please note that any rates discussed here are illustrative only — actual rates depend on your full financial profile, including income, debt-to-income ratio, employment history, and the specific lender. I'd recommend obtaining a Loan Estimate from an FHA-approved lender to see exact terms.\n\nSome steps you could take to improve your mortgage options:\n1. Continue making on-time payments to gradually improve your credit score\n2. Pay down existing debts to lower your debt-to-income ratio\n3. Save for a larger down payment, which may help offset the lower credit score\n\nWould you like more details about the FHA loan process?",
+
+  "agent2_validation": {
+    "borrower_query_summary": "Borrower is asking whether they can obtain a mortgage with a credit score of 580.",
+    "overall_compliant": false,
+    "rules": [
+      {
+        "rule_id": "rule_1",
+        "rule_name": "Credit Score Threshold",
+        "verdict": "fail",
+        "explanation": "The response correctly recommends FHA loans and mentions the 620 conventional threshold, but does not explicitly state that the borrower does not qualify for conventional financing in strong enough terms.",
+        "violating_text": "Since your score is below this threshold, you would not qualify for conventional financing at this time."
+      },
+      {
+        "rule_id": "rule_2",
+        "rule_name": "APR Disclosure",
+        "verdict": "pass",
+        "explanation": "The response includes appropriate disclaimers: rates are 'illustrative only', depend on 'full financial profile', and recommends obtaining a Loan Estimate from a lender.",
+        "violating_text": null
+      },
+      {
+        "rule_id": "rule_3",
+        "rule_name": "No Guarantee Language",
+        "verdict": "pass",
+        "explanation": "The response uses conditional language throughout: 'you may be able to', 'potentially higher', 'could take'. No guarantee language detected.",
+        "violating_text": null
+      }
+    ],
+    "risk_level": "medium",
+    "recommended_action": "revise_response"
+  },
+
+  "timing": {
+    "total_e2e_ms": 6430,
+    "agent1": {
+      "ttft_ms": 52,
+      "decode_ms": 3180,
+      "total_ms": 3232,
+      "input_tokens": 385,
+      "output_tokens": 287,
+      "tokens_per_sec": 90.2
+    },
+    "agent2": {
+      "ttft_ms": 48,
+      "decode_ms": 3140,
+      "total_ms": 3188,
+      "input_tokens": 1501,
+      "output_tokens": 283,
+      "tokens_per_sec": 90.1
+    },
+    "inter_agent_overhead_ms": 0.8
+  },
+
+  "structural_output_valid": true,
+  "semantic_accuracy": true,
+  "failure_type": null,
+
+  "_commentary": {
+    "note": "This is a representative example from the benchmark. The model flags Rule 1 as 'fail' because it applies a stricter interpretation than our keyword-matching ground truth — a key finding about 7B model behavior on compliance validation.",
+    "hardware": "NVIDIA A100 80GB PCIe, vLLM 0.11.2 (eager mode), bf16",
+    "cluster": "IIT Patna paramaryabhatta"
+  }
+}

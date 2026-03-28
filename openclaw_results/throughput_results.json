@@ -1,0 +1,42 @@
+[
+  {
+    "concurrency": 1,
+    "total_time_s": 7.14,
+    "throughput_pipelines_per_sec": 0.14,
+    "avg_latency_ms": 6807.7,
+    "valid_count": 1,
+    "total_count": 1
+  },
+  {
+    "concurrency": 2,
+    "total_time_s": 23.718,
+    "throughput_pipelines_per_sec": 0.084,
+    "avg_latency_ms": 23447.9,
+    "valid_count": 2,
+    "total_count": 2
+  },
+  {
+    "concurrency": 4,
+    "total_time_s": 7.812,
+    "throughput_pipelines_per_sec": 0.512,
+    "avg_latency_ms": 6796.0,
+    "valid_count": 4,
+    "total_count": 4
+  },
+  {
+    "concurrency": 8,
+    "total_time_s": 7.855,
+    "throughput_pipelines_per_sec": 1.018,
+    "avg_latency_ms": 6766.3,
+    "valid_count": 8,
+    "total_count": 8
+  },
+  {
+    "concurrency": 16,
+    "total_time_s": 8.315,
+    "throughput_pipelines_per_sec": 1.924,
+    "avg_latency_ms": 7221.3,
+    "valid_count": 16,
+    "total_count": 16
+  }
+]
